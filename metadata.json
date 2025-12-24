@@ -1,0 +1,7 @@
+{
+  "name": "Jordanian Restaurant Management System",
+  "description": "A comprehensive system for managing restaurant menus, taking orders, and tracking monthly sales in Jordanian Dinars (JOD). Includes POS functionality and sales analytics.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
